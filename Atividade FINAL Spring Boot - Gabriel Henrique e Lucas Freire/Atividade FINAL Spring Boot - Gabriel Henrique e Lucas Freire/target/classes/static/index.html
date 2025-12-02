@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Blog</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-container">
+
+    <header class="header">
+      <h1>Blog</h1>
+    </header>
+
+    <main id="blogView" class="content-box">
+      <section id="postList"></section>
+      <button id="showFormBtn" class="btn-add">Incluir nova publicação</button>
+    </main>
+
+    <section id="formView" class="content-box hidden">
+      <h2 id="formTitle">Incluir nova publicação</h2>
+
+      <div id="messageArea"></div>
+
+      <form id="postForm">
+
+        <label class="form-label">Título
+          <input class="form-input" name="titulo" required>
+        </label>
+
+        <label class="form-label">Autor
+          <input class="form-input" name="autor" required>
+        </label>
+
+        <label class="form-label">Data de publicação
+          <input type="date" class="form-input" name="data" required>
+        </label>
+
+        <label class="form-label">Texto
+          <textarea class="form-textarea" name="texto" required minlength="10"></textarea>
+        </label>
+
+        <button type="submit" class="btn-save">Salvar</button>
+        <button type="button" id="cancelBtn" class="btn-cancel">Cancelar</button>
+      </form>
+    </section>
+
+    <footer id="siteFooter" class="footer">
+      <p>Gabriel Henrique Almeida Resende / Lucas Freire de Souza / Turma TADS 3NA / 2025</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

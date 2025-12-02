@@ -1,0 +1,234 @@
+/* --- Reset Básico --- */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #efefef;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* --- Container Principal --- */
+.page-container {
+    background-color: #efefef;
+    border: 2px solid #7f7f7f;
+    width: 100%;
+    max-width: 650px;
+    position: relative;
+    padding-bottom: 50px;
+    min-height: 600px;
+}
+
+/* --- Cabeçalho --- */
+.header h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: normal;
+    color: #000;
+}
+
+/* --- Áreas de Conteúdo --- */
+.content-box {
+    padding: 0 20px 20px 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- LISTAGEM --- */
+.post-card {
+    background-color: #fff;
+    border: 1px solid #003366;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.post-card h2 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.post-meta {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.post-text {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.tag-unpublished {
+    background-color: #ed7d31;
+    color: white;
+    padding: 2px 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+/* Botões do Card */
+.actions {
+    display: flex;
+    gap: 30px; 
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* --- FORMULÁRIO --- */
+#postForm {
+    border: 1px solid #003366;
+    background-color: #fff;
+    padding: 20px;
+}
+
+#formTitle {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-left: 20px; 
+}
+
+
+#formView h2 {
+    font-size: 18px;
+    margin: 0 0 20px 0;
+    padding: 0;
+}
+
+.form-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.form-input {
+    width: 65%;
+    padding: 5px;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+.form-label:has(textarea), 
+.form-label.textarea-group { 
+    display: block; 
+}
+
+.form-textarea {
+    display: block;
+    width: 100%;
+    height: 100px;
+    margin-top: 5px;
+    border: 1px solid #000;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: inherit;
+}
+
+/* Botões Gerais */
+.btn {
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 5px 30px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-blue {
+    background-color: #5b9bd5;
+    border-color: #4178be;
+}
+.btn-blue:hover { background-color: #4a8ad0; }
+
+.btn-red {
+    background-color: #c00000;
+    border-color: #900000;
+}
+.btn-red:hover { background-color: #a00000; }
+
+/* Botão Incluir */
+.btn-add {
+    display: block;
+    width: 250px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #5b9bd5;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn-add:hover { background-color: #4a8ad0; }
+
+/* Botão Salvar */
+.btn-save {
+    background-color: #5b9bd5;
+    color: white;
+    width: 150px;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+/* Botão Cancelar */
+.btn-cancel {
+    background-color: #c00000;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: 1px solid #333;
+}
+
+/* --- Mensagens --- */
+.msg-success {
+    color: green;
+    background-color: #d4edda;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+    border: 1px solid #c3e6cb;
+}
+.msg-error {
+    color: #721c24;
+    background-color: #f8d7da;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+    border: 1px solid #f5c6cb;
+}
+
+/* --- Rodapé --- */
+.footer {
+    background-color: #7f7f7f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
